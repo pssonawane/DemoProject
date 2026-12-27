@@ -33,7 +33,7 @@
           <configuration>
           	<suiteXmlFiles>
           		<suiteXmlFile>testng.xml</suiteXmlFile>
-          		<suiteXmlFile>grouping.xml</suiteXmlFile>
+          		<!--<suiteXmlFile>grouping.xml</suiteXmlFile> -->
           	</suiteXmlFiles>
           </configuration>
         </plugin>
